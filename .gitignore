@@ -1,0 +1,21 @@
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Compiled outputs
+out/
+target/
+classes/
+*.class
+
+# Downloaded resources
+lib/
+*.jar
+
+# macOS
+.DS_Store
+
+# Databases
+helpdesk.db
+*.db
